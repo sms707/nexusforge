@@ -1,19 +1,9 @@
-"""Knowledge compilation service — chunks → embeddings → clusters → manifest."""
+"""Knowledge compilation service."""
 
-from app.models.manifest import Entity, Manifest, Relationship
+from app.models.manifest import Entity, Manifest
 
 
 async def compile_to_manifest(chunks: list[dict], title: str = "Untitled") -> Manifest:
-    """Compile text chunks into a structured Manifest.
-
-    Steps:
-    1. Chunk documents into semantic units
-    2. Generate embeddings (via OpenAI)
-    3. Cluster related chunks
-    4. Extract entities and relationships
-    5. Build answer shapes
-    """
-    # Placeholder — full implementation in Phase 2
     entities = []
     seen: set[str] = set()
     for chunk in chunks:
