@@ -1,3 +1,27 @@
-from app.models.manifest import Entity, Relationship, AnswerShape, Manifest
+"""Data models for NexusForge."""
 
-__all__ = ["Entity", "Relationship", "AnswerShape", "Manifest"]
+from .manifest import (
+    Manifest,
+    Entity,
+    Relationship,
+    AnswerShape,
+    KnowledgeGraph,
+    SourceReference,
+)
+from .document import Document, DocumentChunk, DocumentSource
+from .query import QueryRequest, QueryResponse, QueryResult
+
+__all__ = [
+    "Manifest",
+    "Entity",
+    "Relationship",
+    "AnswerShape",
+    "KnowledgeGraph",
+    "SourceReference",
+    "Document",
+    "DocumentChunk",
+    "DocumentSource",
+    "QueryRequest",
+    "QueryResponse",
+    "QueryResult",
+]
