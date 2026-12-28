@@ -1,4 +1,4 @@
-"""Query engine — accepts natural language, returns typed answers with citations."""
+"""Query engine."""
 
 from app.models.manifest import Manifest
 
@@ -8,17 +8,6 @@ async def query_manifest(
     question: str,
     top_k: int = 5,
 ) -> dict:
-    """Query a compiled manifest and return structured answers.
-
-    Args:
-        manifest: The compiled knowledge manifest.
-        question: Natural language question.
-        top_k: Max entities to consider.
-
-    Returns:
-        dict with answer, citations, confidence.
-    """
-    # Placeholder — full implementation in Phase 2
     matching = [
         e for e in manifest.entities
         if any(word in e.name.lower() for word in question.lower().split())
